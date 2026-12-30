@@ -93,12 +93,12 @@
         <geom name="left_hip_yaw_link_vis" class="visual" mesh="left_hip_yaw_link_visual" rgba="0.22 0.24 0.28 1.0" />
         <geom name="left_hip_yaw_link_col" class="collision" type="mesh" mesh="left_hip_yaw_link_collision" />
         <body name="left_hip_roll_link" pos="0.00405 1.123053e-11 -0.027685">
-          <joint name="left_hip_roll_joint" class="xh540_joint" type="hinge" axis="1 0 0" range="-0.5236 0.7854" />
+          <joint name="left_hip_roll_joint" class="xh540_joint" type="hinge" axis="1 0 0" range="-0.1200 0.5236" />
           <inertial pos="-0.017111 -0.000184 -0.015151" mass="0.378460" fullinertia="1.688361e-04 3.354690e-04 2.604308e-04 1.175486e-06 -2.264460e-06 2.962371e-07" />
           <geom name="left_hip_roll_link_vis" class="visual" mesh="left_hip_roll_link_visual" rgba="0.22 0.24 0.28 1.0" />
           <geom name="left_hip_roll_link_col" class="collision" type="mesh" mesh="left_hip_roll_link_collision" />
           <body name="left_thigh_link" pos="0 0 0">
-            <joint name="left_hip_pitch_joint" class="xh540_joint" type="hinge" axis="0 1 0" range="-1.5708 1.0472" />
+            <joint name="left_hip_pitch_joint" class="xh540_joint" type="hinge" axis="0 1 0" range="-1.5708 0.6700" />
             <inertial pos="0.001271 -0.00031 -0.093603" mass="0.236566" fullinertia="3.388308e-04 2.985351e-04 8.653186e-05 -7.456150e-08 -3.146468e-06 -2.484308e-06" />
             <geom name="left_thigh_link_vis" class="visual" mesh="left_thigh_link_visual" rgba="0.22 0.24 0.28 1.0" />
             <geom name="left_thigh_link_col" class="collision" type="mesh" mesh="left_thigh_link_collision" />
@@ -108,7 +108,7 @@
               <geom name="left_shank_link_vis" class="visual" mesh="left_shank_link_visual" rgba="0.22 0.24 0.28 1.0" />
               <geom name="left_shank_link_col" class="collision" type="mesh" mesh="left_shank_link_collision" />
               <body name="left_ankle_pitch_link" pos="0.00021 -5.000000e-05 -0.126">
-                <joint name="left_ankle_pitch_joint" class="xh540_joint" type="hinge" axis="0 1 0" range="-1.0472 1.0472" />
+                <joint name="left_ankle_pitch_joint" class="xh540_joint" type="hinge" axis="0 1 0" range="-1.0472 0.7000" />
                 <inertial pos="-0.017108 -0.000184 0.015151" mass="0.378460" fullinertia="1.688361e-04 3.355383e-04 2.605000e-04 1.177425e-06 2.281334e-06 -2.961201e-07" />
                 <geom name="left_ankle_pitch_link_vis" class="visual" mesh="left_ankle_pitch_link_visual" rgba="0.22 0.24 0.28 1.0" />
                 <geom name="left_ankle_pitch_link_col" class="collision" type="mesh" mesh="left_ankle_pitch_link_collision" />
@@ -130,12 +130,12 @@
         <geom name="right_hip_yaw_link_vis" class="visual" mesh="right_hip_yaw_link_visual" rgba="0.22 0.24 0.28 1.0" />
         <geom name="right_hip_yaw_link_col" class="collision" type="mesh" mesh="right_hip_yaw_link_collision" />
         <body name="right_hip_roll_link" pos="0.00405 1.239665e-11 -0.027685">
-          <joint name="right_hip_roll_joint" class="xh540_joint" type="hinge" axis="1 0 0" range="-0.7854 0.5236" />
+          <joint name="right_hip_roll_joint" class="xh540_joint" type="hinge" axis="1 0 0" range="-0.5236 0.1200" />
           <inertial pos="-0.017111 0.000184 -0.015152" mass="0.378460" fullinertia="1.688346e-04 3.354622e-04 2.604283e-04 -1.176472e-06 -2.267718e-06 -2.959796e-07" />
           <geom name="right_hip_roll_link_vis" class="visual" mesh="right_hip_roll_link_visual" rgba="0.22 0.24 0.28 1.0" />
           <geom name="right_hip_roll_link_col" class="collision" type="mesh" mesh="right_hip_roll_link_collision" />
           <body name="right_thigh_link" pos="0 0 0">
-            <joint name="right_hip_pitch_joint" class="xh540_joint" type="hinge" axis="0 1 0" range="-1.5708 1.0472" />
+            <joint name="right_hip_pitch_joint" class="xh540_joint" type="hinge" axis="0 1 0" range="-1.5708 0.6700" />
             <inertial pos="0.001271 0.00031 -0.093602" mass="0.236567" fullinertia="3.388302e-04 2.985345e-04 8.653165e-05 7.314092e-08 -3.146046e-06 2.483460e-06" />
             <geom name="right_thigh_link_vis" class="visual" mesh="right_thigh_link_visual" rgba="0.22 0.24 0.28 1.0" />
             <geom name="right_thigh_link_col" class="collision" type="mesh" mesh="right_thigh_link_collision" />
@@ -145,7 +145,7 @@
               <geom name="right_shank_link_vis" class="visual" mesh="right_shank_link_visual" rgba="0.22 0.24 0.28 1.0" />
               <geom name="right_shank_link_col" class="collision" type="mesh" mesh="right_shank_link_collision" />
               <body name="right_ankle_pitch_link" pos="0.00021 5.000000e-05 -0.126">
-                <joint name="right_ankle_pitch_joint" class="xh540_joint" type="hinge" axis="0 1 0" range="-1.0472 1.0472" />
+                <joint name="right_ankle_pitch_joint" class="xh540_joint" type="hinge" axis="0 1 0" range="-1.0472 0.7000" />
                 <inertial pos="-0.017108 0.000184 0.015152" mass="0.378460" fullinertia="1.688346e-04 3.355361e-04 2.605023e-04 -1.176234e-06 2.281898e-06 2.959134e-07" />
                 <geom name="right_ankle_pitch_link_vis" class="visual" mesh="right_ankle_pitch_link_visual" rgba="0.22 0.24 0.28 1.0" />
                 <geom name="right_ankle_pitch_link_col" class="collision" type="mesh" mesh="right_ankle_pitch_link_collision" />
@@ -189,16 +189,16 @@
 
   <actuator>
     <position name="left_hip_yaw_joint_act" joint="left_hip_yaw_joint" kp="25.0" kv="1.5" ctrlrange="-0.7854 0.7854" forcerange="-10.00 10.00" />
-    <position name="left_hip_roll_joint_act" joint="left_hip_roll_joint" kp="25.0" kv="1.5" ctrlrange="-0.5236 0.7854" forcerange="-10.00 10.00" />
-    <position name="left_hip_pitch_joint_act" joint="left_hip_pitch_joint" kp="25.0" kv="1.5" ctrlrange="-1.5708 1.0472" forcerange="-10.00 10.00" />
+    <position name="left_hip_roll_joint_act" joint="left_hip_roll_joint" kp="25.0" kv="1.5" ctrlrange="-0.1200 0.5236" forcerange="-10.00 10.00" />
+    <position name="left_hip_pitch_joint_act" joint="left_hip_pitch_joint" kp="25.0" kv="1.5" ctrlrange="-1.5708 0.6700" forcerange="-10.00 10.00" />
     <position name="left_knee_pitch_joint_act" joint="left_knee_pitch_joint" kp="25.0" kv="1.5" ctrlrange="-0.0500 2.0944" forcerange="-10.00 10.00" />
-    <position name="left_ankle_pitch_joint_act" joint="left_ankle_pitch_joint" kp="25.0" kv="1.5" ctrlrange="-1.0472 1.0472" forcerange="-10.00 10.00" />
+    <position name="left_ankle_pitch_joint_act" joint="left_ankle_pitch_joint" kp="25.0" kv="1.5" ctrlrange="-1.0472 0.7000" forcerange="-10.00 10.00" />
     <position name="left_ankle_roll_joint_act" joint="left_ankle_roll_joint" kp="25.0" kv="1.5" ctrlrange="-0.6109 0.6109" forcerange="-10.00 10.00" />
     <position name="right_hip_yaw_joint_act" joint="right_hip_yaw_joint" kp="25.0" kv="1.5" ctrlrange="-0.7854 0.7854" forcerange="-10.00 10.00" />
-    <position name="right_hip_roll_joint_act" joint="right_hip_roll_joint" kp="25.0" kv="1.5" ctrlrange="-0.7854 0.5236" forcerange="-10.00 10.00" />
-    <position name="right_hip_pitch_joint_act" joint="right_hip_pitch_joint" kp="25.0" kv="1.5" ctrlrange="-1.5708 1.0472" forcerange="-10.00 10.00" />
+    <position name="right_hip_roll_joint_act" joint="right_hip_roll_joint" kp="25.0" kv="1.5" ctrlrange="-0.5236 0.1200" forcerange="-10.00 10.00" />
+    <position name="right_hip_pitch_joint_act" joint="right_hip_pitch_joint" kp="25.0" kv="1.5" ctrlrange="-1.5708 0.6700" forcerange="-10.00 10.00" />
     <position name="right_knee_pitch_joint_act" joint="right_knee_pitch_joint" kp="25.0" kv="1.5" ctrlrange="-0.0500 2.0944" forcerange="-10.00 10.00" />
-    <position name="right_ankle_pitch_joint_act" joint="right_ankle_pitch_joint" kp="25.0" kv="1.5" ctrlrange="-1.0472 1.0472" forcerange="-10.00 10.00" />
+    <position name="right_ankle_pitch_joint_act" joint="right_ankle_pitch_joint" kp="25.0" kv="1.5" ctrlrange="-1.0472 0.7000" forcerange="-10.00 10.00" />
     <position name="right_ankle_roll_joint_act" joint="right_ankle_roll_joint" kp="25.0" kv="1.5" ctrlrange="-0.6109 0.6109" forcerange="-10.00 10.00" />
     <position name="left_shoulder_pitch_joint_act" joint="left_shoulder_pitch_joint" kp="15.0" kv="0.8" ctrlrange="-2.6180 2.6180" forcerange="-6.00 6.00" />
     <position name="right_shoulder_pitch_joint_act" joint="right_shoulder_pitch_joint" kp="15.0" kv="0.8" ctrlrange="-2.6180 2.6180" forcerange="-6.00 6.00" />
